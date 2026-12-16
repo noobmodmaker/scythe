@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="soulreaper"
+version="1.0.0"
+displayName="Soul Reaper"
+description='''Adds the Soul Reaper scythe: 12 attack damage, an 8-block dash with a 1-second cooldown, and a 150 HP player health bar.'''
+[[dependencies.soulreaper]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.soulreaper]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

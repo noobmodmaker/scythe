@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "model": "soulreaper:models/item/Rwby_scythe_Materials.obj",
+  "flip-v": true,
+  "automatic_culling": false,
+  "shade_quads": false,
+  "textures": {
+    "particle": "soulreaper:item/soul_reaper"
+  }
+}
